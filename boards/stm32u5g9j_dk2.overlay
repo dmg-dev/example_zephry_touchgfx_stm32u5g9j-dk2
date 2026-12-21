@@ -1,0 +1,15 @@
+/{
+	chosen {
+	};
+	zephyr,user {
+		vsync_freq_gpios = <&gpioc 0 GPIO_ACTIVE_HIGH>;
+		render_time_gpios = <&gpioc 10 GPIO_ACTIVE_HIGH>;
+		frame_rate_gpios = <&gpioc 11 GPIO_ACTIVE_HIGH>;
+		mcu_active_gpios = <&gpioc 12 GPIO_ACTIVE_HIGH>;
+	};
+};
+
+/* Disable the LTDC in Zephyr device tree, as we will manually configure it. */
+&ltdc {
+	status = "disabled";
+};

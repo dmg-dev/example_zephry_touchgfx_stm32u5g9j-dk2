@@ -1,0 +1,29 @@
+# build
+/build*
+build/
+build_*/
+__pycache__/
+/twister-out*
+
+# editors
+.vscode
+*.swp
+*~
+
+# python
+.venv
+
+# docs
+/doc/_build*
+
+# TouchGFX
+/TouchGFX/*_backup.touchgfx
+/TouchGFX/assets/
+/TouchGFX/build/
+/TouchGFX/config/
+/TouchGFX/generated/
+/TouchGFX/gui/
+/TouchGFX/simulator/
+/TouchGFX/target.config
+/TouchGFX/lib/touchgfx/
+/TouchGFX/lib/touchgfx_backup*/
