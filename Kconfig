@@ -1,12 +1,12 @@
 #
 # This file is the application Kconfig entry point.
 #
-
 menu "Zephyr"
 
 # STM32U5G9 supports IRQ numbers 0 to 140.
 # Override the automatically calculated interrupt table size
 # to accommodate graphics peripherals accessed directly via HAL.
+# The position before source "Kconfig.zephyr" is intentional, as Kconfig uses the first applicable default.
 config NUM_IRQS
   default 141
 
@@ -22,6 +22,8 @@ config MYAPP_STM32
   select USE_STM32_HAL_LTDC
   select USE_STM32_HAL_LTDC_EX
   select USE_STM32_HAL_GPIO
+  help 
+    Enable STM32 HAL functions so we can manually init the display.
 
 endmenu
 
